@@ -790,3 +790,120 @@ body .sidebar-organizer-hidden {
 	pointer-events: none;
 	z-index: 99998;
 }
+
+/* ===== 分组功能手动排序（#3） ===== */
+.selected-list .reorder-hint,
+.simple-group-container .reorder-hint {
+	margin: -4px 0 8px 0;
+	font-size: 11px;
+	line-height: 1.4;
+	color: var(--text-muted);
+}
+
+.selected-action-item {
+	position: relative;
+	user-select: none;
+	-webkit-user-select: none;
+	transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.selected-action-item .drag-handle {
+	cursor: grab;
+	color: var(--text-faint);
+	font-size: 14px;
+	line-height: 1;
+	padding: 0 2px;
+	flex-shrink: 0;
+}
+
+.selected-action-item .drag-handle:active {
+	cursor: grabbing;
+}
+
+.selected-action-item:hover .drag-handle {
+	color: var(--text-muted);
+}
+
+.selected-action-item.dragging {
+	opacity: 0.4;
+}
+
+.selected-action-item.drop-before::before,
+.selected-action-item.drop-after::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	height: 2px;
+	background: var(--interactive-accent);
+	border-radius: 1px;
+	pointer-events: none;
+}
+
+.selected-action-item.drop-before::before {
+	top: -3px;
+}
+
+.selected-action-item.drop-after::after {
+	bottom: -3px;
+}
+
+.selected-action-item .item-controls {
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	flex-shrink: 0;
+}
+
+.selected-action-item .move-btn {
+	cursor: pointer;
+	color: var(--text-muted);
+	font-size: 11px;
+	line-height: 1;
+	padding: 3px 4px;
+	border-radius: 3px;
+}
+
+.selected-action-item .move-btn:hover {
+	color: var(--text-normal);
+	background: var(--background-modifier-hover);
+}
+
+.selected-action-item .move-btn.is-disabled {
+	opacity: 0.25;
+	cursor: default;
+	pointer-events: none;
+}
+
+.is-mobile .selected-action-item .drag-handle {
+	display: none;
+}
+
+/* ===== 可用功能搜索框 ===== */
+.sidebar-organizer-search {
+	margin: 0 0 8px 0;
+}
+
+.sidebar-organizer-search-input {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 6px 10px;
+	font-size: 12px;
+	border-radius: 6px;
+	border: 1px solid var(--background-modifier-border);
+	background: var(--background-primary);
+	color: var(--text-normal);
+}
+
+.sidebar-organizer-search-input:focus {
+	outline: none;
+	border-color: var(--interactive-accent);
+	box-shadow: 0 0 0 1px var(--interactive-accent);
+}
+
+.search-empty-hint {
+	text-align: center;
+	color: var(--text-muted);
+	font-size: 12px;
+	padding: 12px 8px;
+}

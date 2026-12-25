@@ -71,6 +71,18 @@ try {
 	assert.equal(sidebar.extractActionLabel('well-known - plugin'), 'plugin');
 	assert.equal(sidebar.extractActionLabel('A – B'), 'B');
 
+	// ensureSvgNamespace：自定义图标（addIcon 注册）outerHTML 缺少 xmlns 时补上，已有则不改动
+	assert.equal(
+		sidebar.ensureSvgNamespace('<svg viewBox="0 0 100 100" class="svg-icon BratIcon"><path d="M0 0"/></svg>'),
+		'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="svg-icon BratIcon"><path d="M0 0"/></svg>'
+	);
+	assert.equal(
+		sidebar.ensureSvgNamespace('  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path/></svg>  '),
+		'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path/></svg>'
+	);
+	assert.equal(sidebar.ensureSvgNamespace('not svg'), 'not svg');
+	assert.equal(sidebar.ensureSvgNamespace(''), '');
+
 	// ---- hotkeys：格式化 ----
 	assert.equal(hotkeys.formatHotkey({ modifiers: ['Mod'], key: 'k' }, true), '⌘ K');
 	assert.equal(hotkeys.formatHotkey({ modifiers: ['Shift', 'Mod'], key: 'p' }, true), '⌘ ⇧ P');
