@@ -923,9 +923,12 @@ export class SidebarOrganizerPlugin extends Plugin {
 	}
 
 	private identifyAction(element: HTMLElement): SidebarAction | null {
-		const ariaLabel = element.getAttribute('aria-label') || '';
+		// 分组主按钮的 aria-label 会被 bindPopupMenu 摘到 data-original-label（避免与弹出菜单重叠），
+		// 重新扫描时必须回退读取，否则分组第一个按钮会在编辑弹窗里消失
+		const ariaLabel = element.getAttribute('aria-label') || element.getAttribute('data-original-label') || '';
 		const dataView = element.getAttribute('data-view') || '';
-		const svgIcon = element.querySelector('svg')?.outerHTML || '';
+		// 主按钮的图标可能已被自定义分组图标替换，优先取替换前的原图标
+		const svgIcon = element.getAttribute('data-original-svg') || element.querySelector('svg')?.outerHTML || '';
 
 		const displayName = ariaLabel;
 		if (!displayName) return null;

@@ -1,6 +1,18 @@
 // ==================== 安全 SVG 操作 ====================
 
 /**
+ * 补齐根 <svg> 缺失的 xmlns 命名空间。
+ * 插件用 addIcon() 注册的自定义图标（BRAT、Excalidraw、Templater 等）
+ * 经 outerHTML 取出后没有 xmlns，按 image/svg+xml 解析会得到命名空间为 null
+ * 的元素，插入 DOM 后浏览器不会按 SVG 渲染（表现为图标空白）。
+ */
+export function ensureSvgNamespace(svgContent: string): string {
+	const trimmed = (svgContent || '').trim();
+	if (!trimmed.includes('<svg')) return trimmed;
+	return trimmed.replace(/<svg(?![^>]*\bxmlns\s*=)/i, '<svg xmlns="http://www.w3.org/2000/svg"');
+}
+
+/**
  * 安全地将 SVG 内容插入到元素中
  */
 export function setSvgContent(element: HTMLElement, svgContent: string): void {
@@ -8,7 +20,7 @@ export function setSvgContent(element: HTMLElement, svgContent: string): void {
 	if (!svgContent || !svgContent.includes('<svg')) return;
 
 	const parser = new DOMParser();
-	const doc = parser.parseFromString(svgContent.trim(), 'image/svg+xml');
+	const doc = parser.parseFromString(ensureSvgNamespace(svgContent), 'image/svg+xml');
 	const svg = doc.querySelector('svg');
 	if (svg) {
 		hardenSvg(svg);
@@ -26,7 +38,7 @@ export function parseSvg(svgContent: string): SVGSVGElement | null {
 	if (!svgContent || !svgContent.includes('<svg')) return null;
 
 	const parser = new DOMParser();
-	const doc = parser.parseFromString(svgContent.trim(), 'image/svg+xml');
+	const doc = parser.parseFromString(ensureSvgNamespace(svgContent), 'image/svg+xml');
 	const svg = doc.querySelector('svg');
 	if (svg) hardenSvg(svg);
 	return svg;

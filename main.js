@@ -93,6 +93,13 @@ var SidebarOrganizer = (() => {
       availableFunctions: "\u53EF\u7528\u529F\u80FD",
       groupFunctions: "\u5206\u7EC4\u529F\u80FD",
       clickToAdd: "\u70B9\u51FB\u5DE6\u4FA7\u529F\u80FD\u6DFB\u52A0\u5230\u5206\u7EC4",
+      reorderHint: "\u62D6\u52A8\u53F3\u4FA7\u529F\u80FD\u6216\u4F7F\u7528 \u2191 \u2193 \u8C03\u6574\u987A\u5E8F\uFF0C\u987A\u5E8F\u5373\u5F39\u51FA\u83DC\u5355\u4E2D\u7684\u663E\u793A\u987A\u5E8F",
+      dragToReorder: "\u62D6\u52A8\u8C03\u6574\u987A\u5E8F",
+      moveUp: "\u4E0A\u79FB",
+      moveDown: "\u4E0B\u79FB",
+      removeAction: "\u79FB\u9664",
+      searchPlaceholder: "\u641C\u7D22\u6309\u94AE\u540D\u79F0\u2026",
+      searchNoResult: "\u6CA1\u6709\u5339\u914D\u7684\u529F\u80FD",
       nextStep: "\u4E0B\u4E00\u6B65",
       previousStep: "\u4E0A\u4E00\u6B65",
       setNameAndIcon: "\u8BBE\u7F6E\u540D\u79F0\u548C\u56FE\u6807",
@@ -166,6 +173,13 @@ var SidebarOrganizer = (() => {
       availableFunctions: "Available Functions",
       groupFunctions: "Group Functions",
       clickToAdd: "Click left functions to add to group",
+      reorderHint: "Drag items or use \u2191 \u2193 to reorder. This order is used in the popup menu.",
+      dragToReorder: "Drag to reorder",
+      moveUp: "Move up",
+      moveDown: "Move down",
+      removeAction: "Remove",
+      searchPlaceholder: "Search button names\u2026",
+      searchNoResult: "No matching functions",
       nextStep: "Next",
       previousStep: "Previous",
       setNameAndIcon: "Set Name and Icon",
@@ -239,6 +253,13 @@ var SidebarOrganizer = (() => {
       availableFunctions: "\u5229\u7528\u53EF\u80FD\u306A\u6A5F\u80FD",
       groupFunctions: "\u30B0\u30EB\u30FC\u30D7\u306E\u6A5F\u80FD",
       clickToAdd: "\u5DE6\u5074\u306E\u6A5F\u80FD\u3092\u30AF\u30EA\u30C3\u30AF\u3057\u3066\u30B0\u30EB\u30FC\u30D7\u306B\u8FFD\u52A0",
+      reorderHint: "\u53F3\u5074\u306E\u9805\u76EE\u3092\u30C9\u30E9\u30C3\u30B0\u3059\u308B\u304B \u2191 \u2193 \u3067\u4E26\u3079\u66FF\u3048\u3067\u304D\u307E\u3059\u3002\u3053\u306E\u9806\u756A\u304C\u30DD\u30C3\u30D7\u30A2\u30C3\u30D7\u30E1\u30CB\u30E5\u30FC\u306B\u53CD\u6620\u3055\u308C\u307E\u3059",
+      dragToReorder: "\u30C9\u30E9\u30C3\u30B0\u3057\u3066\u4E26\u3079\u66FF\u3048",
+      moveUp: "\u4E0A\u3078\u79FB\u52D5",
+      moveDown: "\u4E0B\u3078\u79FB\u52D5",
+      removeAction: "\u524A\u9664",
+      searchPlaceholder: "\u30DC\u30BF\u30F3\u540D\u3092\u691C\u7D22\u2026",
+      searchNoResult: "\u4E00\u81F4\u3059\u308B\u6A5F\u80FD\u304C\u3042\u308A\u307E\u305B\u3093",
       nextStep: "\u6B21\u3078",
       previousStep: "\u623B\u308B",
       setNameAndIcon: "\u540D\u524D\u3068\u30A2\u30A4\u30B3\u30F3\u3092\u8A2D\u5B9A",
@@ -312,6 +333,13 @@ var SidebarOrganizer = (() => {
       availableFunctions: "\uC0AC\uC6A9 \uAC00\uB2A5\uD55C \uAE30\uB2A5",
       groupFunctions: "\uADF8\uB8F9 \uAE30\uB2A5",
       clickToAdd: "\uC67C\uCABD \uAE30\uB2A5\uC744 \uD074\uB9AD\uD558\uC5EC \uADF8\uB8F9\uC5D0 \uCD94\uAC00",
+      reorderHint: "\uC624\uB978\uCABD \uD56D\uBAA9\uC744 \uB4DC\uB798\uADF8\uD558\uAC70\uB098 \u2191 \u2193 \uB85C \uC21C\uC11C\uB97C \uBCC0\uACBD\uD558\uC138\uC694. \uC774 \uC21C\uC11C\uAC00 \uD31D\uC5C5 \uBA54\uB274\uC5D0 \uBC18\uC601\uB429\uB2C8\uB2E4",
+      dragToReorder: "\uB4DC\uB798\uADF8\uD558\uC5EC \uC21C\uC11C \uBCC0\uACBD",
+      moveUp: "\uC704\uB85C \uC774\uB3D9",
+      moveDown: "\uC544\uB798\uB85C \uC774\uB3D9",
+      removeAction: "\uC81C\uAC70",
+      searchPlaceholder: "\uBC84\uD2BC \uC774\uB984 \uAC80\uC0C9\u2026",
+      searchNoResult: "\uC77C\uCE58\uD558\uB294 \uAE30\uB2A5\uC774 \uC5C6\uC2B5\uB2C8\uB2E4",
       nextStep: "\uB2E4\uC74C",
       previousStep: "\uC774\uC804",
       setNameAndIcon: "\uC774\uB984 \uBC0F \uC544\uC774\uCF58 \uC124\uC815",
@@ -385,6 +413,13 @@ var SidebarOrganizer = (() => {
       availableFunctions: "Verf\xFCgbare Funktionen",
       groupFunctions: "Gruppenfunktionen",
       clickToAdd: "Linke Funktionen anklicken um zur Gruppe hinzuzuf\xFCgen",
+      reorderHint: "Elemente ziehen oder \u2191 \u2193 verwenden, um die Reihenfolge zu \xE4ndern. Diese Reihenfolge gilt im Popup-Men\xFC.",
+      dragToReorder: "Zum Sortieren ziehen",
+      moveUp: "Nach oben",
+      moveDown: "Nach unten",
+      removeAction: "Entfernen",
+      searchPlaceholder: "Schaltfl\xE4chennamen suchen\u2026",
+      searchNoResult: "Keine passenden Funktionen",
       nextStep: "Weiter",
       previousStep: "Zur\xFCck",
       setNameAndIcon: "Name und Symbol festlegen",
@@ -458,6 +493,13 @@ var SidebarOrganizer = (() => {
       availableFunctions: "\u0414\u043E\u0441\u0442\u0443\u043F\u043D\u044B\u0435 \u0444\u0443\u043D\u043A\u0446\u0438\u0438",
       groupFunctions: "\u0424\u0443\u043D\u043A\u0446\u0438\u0438 \u0433\u0440\u0443\u043F\u043F\u044B",
       clickToAdd: "\u041D\u0430\u0436\u043C\u0438\u0442\u0435 \u043D\u0430 \u0444\u0443\u043D\u043A\u0446\u0438\u044E \u0441\u043B\u0435\u0432\u0430 \u0447\u0442\u043E\u0431\u044B \u0434\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u0432 \u0433\u0440\u0443\u043F\u043F\u0443",
+      reorderHint: "\u041F\u0435\u0440\u0435\u0442\u0430\u0441\u043A\u0438\u0432\u0430\u0439\u0442\u0435 \u044D\u043B\u0435\u043C\u0435\u043D\u0442\u044B \u0438\u043B\u0438 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0439\u0442\u0435 \u2191 \u2193 \u0434\u043B\u044F \u0438\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u044F \u043F\u043E\u0440\u044F\u0434\u043A\u0430. \u042D\u0442\u043E\u0442 \u043F\u043E\u0440\u044F\u0434\u043E\u043A \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0430\u0435\u0442\u0441\u044F \u0432 \u043C\u0435\u043D\u044E.",
+      dragToReorder: "\u041F\u0435\u0440\u0435\u0442\u0430\u0449\u0438\u0442\u0435 \u0434\u043B\u044F \u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u043A\u0438",
+      moveUp: "\u0412\u0432\u0435\u0440\u0445",
+      moveDown: "\u0412\u043D\u0438\u0437",
+      removeAction: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C",
+      searchPlaceholder: "\u041F\u043E\u0438\u0441\u043A \u043F\u043E \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u044E \u043A\u043D\u043E\u043F\u043A\u0438\u2026",
+      searchNoResult: "\u041F\u043E\u0434\u0445\u043E\u0434\u044F\u0449\u0438\u0445 \u0444\u0443\u043D\u043A\u0446\u0438\u0439 \u043D\u0435\u0442",
       nextStep: "\u0414\u0430\u043B\u0435\u0435",
       previousStep: "\u041D\u0430\u0437\u0430\u0434",
       setNameAndIcon: "\u0423\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C \u0438\u043C\u044F \u0438 \u0437\u043D\u0430\u0447\u043E\u043A",
@@ -531,6 +573,13 @@ var SidebarOrganizer = (() => {
       availableFunctions: "Funciones disponibles",
       groupFunctions: "Funciones del grupo",
       clickToAdd: "Clic en funci\xF3n izquierda para a\xF1adir al grupo",
+      reorderHint: "Arrastra los elementos o usa \u2191 \u2193 para reordenar. Este orden se usa en el men\xFA emergente.",
+      dragToReorder: "Arrastra para reordenar",
+      moveUp: "Subir",
+      moveDown: "Bajar",
+      removeAction: "Quitar",
+      searchPlaceholder: "Buscar nombres de botones\u2026",
+      searchNoResult: "No hay funciones coincidentes",
       nextStep: "Siguiente",
       previousStep: "Anterior",
       setNameAndIcon: "Establecer nombre e icono",
@@ -604,6 +653,13 @@ var SidebarOrganizer = (() => {
       availableFunctions: "Fonctions disponibles",
       groupFunctions: "Fonctions du groupe",
       clickToAdd: "Cliquer sur les fonctions \xE0 gauche pour les ajouter au groupe",
+      reorderHint: "Glissez les \xE9l\xE9ments ou utilisez \u2191 \u2193 pour les r\xE9ordonner. Cet ordre est utilis\xE9 dans le menu.",
+      dragToReorder: "Glisser pour r\xE9ordonner",
+      moveUp: "Monter",
+      moveDown: "Descendre",
+      removeAction: "Retirer",
+      searchPlaceholder: "Rechercher un nom de bouton\u2026",
+      searchNoResult: "Aucune fonction correspondante",
       nextStep: "Suivant",
       previousStep: "Pr\xE9c\xE9dent",
       setNameAndIcon: "D\xE9finir le nom et l'ic\xF4ne",
@@ -699,11 +755,16 @@ var SidebarOrganizer = (() => {
   }
 
   // src/sidebar.ts
+  function ensureSvgNamespace(svgContent) {
+    const trimmed = (svgContent || "").trim();
+    if (!trimmed.includes("<svg")) return trimmed;
+    return trimmed.replace(/<svg(?![^>]*\bxmlns\s*=)/i, '<svg xmlns="http://www.w3.org/2000/svg"');
+  }
   function setSvgContent(element, svgContent) {
     element.empty();
     if (!svgContent || !svgContent.includes("<svg")) return;
     const parser = new DOMParser();
-    const doc = parser.parseFromString(svgContent.trim(), "image/svg+xml");
+    const doc = parser.parseFromString(ensureSvgNamespace(svgContent), "image/svg+xml");
     const svg = doc.querySelector("svg");
     if (svg) {
       hardenSvg(svg);
@@ -716,7 +777,7 @@ var SidebarOrganizer = (() => {
   function parseSvg(svgContent) {
     if (!svgContent || !svgContent.includes("<svg")) return null;
     const parser = new DOMParser();
-    const doc = parser.parseFromString(svgContent.trim(), "image/svg+xml");
+    const doc = parser.parseFromString(ensureSvgNamespace(svgContent), "image/svg+xml");
     const svg = doc.querySelector("svg");
     if (svg) hardenSvg(svg);
     return svg;
@@ -1016,10 +1077,13 @@ var SidebarOrganizer = (() => {
   var SimpleGroupModal = class extends import_obsidian2.Modal {
     constructor(app, plugin, onSave, existingGroup = null) {
       super(app);
-      this.selectedActions = /* @__PURE__ */ new Set();
+      /** 已选功能的 actionId，数组顺序即分组内显示顺序（也是弹出菜单顺序） */
+      this.selectedActions = [];
       this.groupName = "";
       this.groupIcon = "";
       this.allActions = [];
+      this.draggedActionId = null;
+      this.dropTarget = null;
       this.t = createTranslator(
         () => this.plugin.settings,
         () => getObsidianLocale(this.app)
@@ -1037,9 +1101,12 @@ var SidebarOrganizer = (() => {
       contentEl.empty();
       this.allActions = this.plugin.getAllActions();
       if (this.existingGroup) {
-        this.selectedActions = new Set(
-          this.plugin.resolveActionIdsForCurrentActions(this.allActions, this.existingGroup.actionIds)
+        this.selectedActions = this.plugin.resolveActionIdsForCurrentActions(
+          this.allActions,
+          this.existingGroup.actionIds
         );
+      } else {
+        this.selectedActions = [];
       }
       this.renderStep1();
     }
@@ -1059,7 +1126,7 @@ var SidebarOrganizer = (() => {
       const pluginGroups = /* @__PURE__ */ new Map();
       for (const action of this.allActions) {
         const isAssignedElsewhere = assignedElsewhere.has(action.actionId);
-        const isSelected = this.selectedActions.has(action.actionId);
+        const isSelected = this.selectedActions.includes(action.actionId);
         if (isAssignedElsewhere && !isSelected) continue;
         if (!pluginGroups.has(action.pluginName)) {
           pluginGroups.set(action.pluginName, []);
@@ -1069,12 +1136,30 @@ var SidebarOrganizer = (() => {
       const container = contentEl.createDiv("simple-group-container");
       const leftPanel = container.createDiv("panel-left");
       new import_obsidian2.Setting(leftPanel).setName(this.t("availableFunctions")).setHeading();
+      const searchWrap = leftPanel.createDiv("sidebar-organizer-search");
+      this.searchInput = searchWrap.createEl("input", {
+        cls: "sidebar-organizer-search-input",
+        attr: {
+          type: "search",
+          placeholder: this.t("searchPlaceholder"),
+          "aria-label": this.t("searchPlaceholder")
+        }
+      });
+      this.searchInput.addEventListener("input", () => this.applyActionFilter());
+      this.searchInput.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && this.searchInput.value) {
+          e.stopPropagation();
+          this.searchInput.value = "";
+          this.applyActionFilter();
+        }
+      });
       this.availableContainer = leftPanel.createDiv("actions-list");
       for (const [pluginName, actions] of pluginGroups) {
         const groupEl = this.availableContainer.createDiv("action-group");
+        groupEl.setAttribute("data-search-group", pluginName.toLowerCase());
         const groupActions = groupEl.createDiv("group-actions");
         const groupHeader = groupEl.createDiv("action-group-header");
-        const allSelected = actions.every((a) => this.selectedActions.has(a.actionId));
+        const allSelected = actions.every((a) => this.selectedActions.includes(a.actionId));
         if (allSelected && actions.length > 0) {
           groupHeader.classList.add("all-selected");
         }
@@ -1082,27 +1167,37 @@ var SidebarOrganizer = (() => {
         groupHeader.createSpan("select-all-hint").textContent = this.t("clickSelectAll");
         groupHeader.addEventListener("click", (e) => {
           e.stopPropagation();
-          const allInGroup = actions.every((a) => this.selectedActions.has(a.actionId));
+          const filtering = this.searchInput.value.trim() !== "";
+          const scope = filtering ? actions.filter((a) => {
+            const itemEl = Array.from(groupActions.querySelectorAll(".action-item-draggable")).find((el) => el.getAttribute("data-action-id") === a.actionId);
+            return !itemEl || itemEl.style.display !== "none";
+          }) : actions;
+          if (scope.length === 0) return;
+          const allInGroup = scope.every((a) => this.selectedActions.includes(a.actionId));
           if (allInGroup) {
-            actions.forEach((a) => this.selectedActions.delete(a.actionId));
+            const removeIds = new Set(scope.map((a) => a.actionId));
+            this.selectedActions = this.selectedActions.filter((id) => !removeIds.has(id));
           } else {
-            actions.forEach((a) => this.selectedActions.add(a.actionId));
+            scope.forEach((a) => {
+              if (!this.selectedActions.includes(a.actionId)) this.selectedActions.push(a.actionId);
+            });
           }
           groupActions.querySelectorAll(".action-item-draggable").forEach((el) => {
             const aid = el.getAttribute("data-action-id");
-            if (aid && this.selectedActions.has(aid)) {
+            if (aid && this.selectedActions.includes(aid)) {
               el.classList.add("in-group");
             } else {
               el.classList.remove("in-group");
             }
           });
-          groupHeader.classList.toggle("all-selected", !allInGroup);
+          groupHeader.classList.toggle("all-selected", actions.every((a) => this.selectedActions.includes(a.actionId)));
           this.updateSelectedList();
         });
         for (const action of actions) {
-          const isSelected = this.selectedActions.has(action.actionId);
+          const isSelected = this.selectedActions.includes(action.actionId);
           const itemEl = groupActions.createDiv("action-item-draggable");
           itemEl.setAttribute("data-action-id", action.actionId);
+          itemEl.setAttribute("data-search-name", action.actionName.toLowerCase());
           if (isSelected) itemEl.classList.add("in-group");
           const iconSpan = itemEl.createSpan("item-icon");
           setSvgContent(iconSpan, action.icon);
@@ -1110,15 +1205,15 @@ var SidebarOrganizer = (() => {
           nameSpan.textContent = action.actionName;
           itemEl.addEventListener("click", (e) => {
             e.stopPropagation();
-            if (this.selectedActions.has(action.actionId)) {
-              this.selectedActions.delete(action.actionId);
+            if (this.selectedActions.includes(action.actionId)) {
+              this.selectedActions = this.selectedActions.filter((id) => id !== action.actionId);
               itemEl.classList.remove("in-group");
             } else {
-              this.selectedActions.add(action.actionId);
+              this.selectedActions.push(action.actionId);
               itemEl.classList.add("in-group");
             }
             this.updateSelectedList();
-            const allNowSelected = actions.every((a) => this.selectedActions.has(a.actionId));
+            const allNowSelected = actions.every((a) => this.selectedActions.includes(a.actionId));
             if (allNowSelected) {
               groupHeader.classList.add("all-selected");
             } else {
@@ -1127,45 +1222,148 @@ var SidebarOrganizer = (() => {
           });
         }
       }
+      this.searchEmptyEl = leftPanel.createDiv("search-empty-hint");
+      this.searchEmptyEl.textContent = this.t("searchNoResult");
+      this.searchEmptyEl.style.display = "none";
       const rightPanel = container.createDiv("panel-right");
       new import_obsidian2.Setting(rightPanel).setName(this.t("groupFunctions")).setHeading();
+      rightPanel.createEl("p", {
+        text: this.t("reorderHint"),
+        cls: "sidebar-organizer-hint reorder-hint"
+      });
       this.selectedContainer = rightPanel.createDiv("actions-list selected-list");
+      this.selectedContainer.addEventListener("dragover", (e) => {
+        if (!this.draggedActionId) return;
+        e.preventDefault();
+        if (e.dataTransfer) e.dataTransfer.dropEffect = "move";
+      });
+      this.selectedContainer.addEventListener("drop", (e) => {
+        const draggedId = this.draggedActionId;
+        const target = this.dropTarget;
+        if (!draggedId) return;
+        e.preventDefault();
+        this.draggedActionId = null;
+        this.dropTarget = null;
+        this.clearDropIndicators();
+        if (target && target.id !== draggedId) {
+          this.moveActionRelative(draggedId, target.id, target.after);
+          this.updateSelectedList();
+        }
+      });
       this.updateSelectedList();
       const buttonContainer = contentEl.createDiv("modal-button-container");
       buttonContainer.createEl("button", { text: this.t("cancel") }).addEventListener("click", () => this.close());
       buttonContainer.createEl("button", { text: this.t("nextStep"), cls: "mod-cta" }).addEventListener("click", () => {
-        if (this.selectedActions.size === 0) {
+        if (this.selectedActions.length === 0) {
           new import_obsidian2.Notice(this.t("pleaseSelectOne"));
           return;
         }
         this.renderStep2();
       });
     }
+    /** 按搜索框关键词过滤左侧可用功能（匹配按钮名或插件分组名） */
+    applyActionFilter() {
+      if (!this.availableContainer || !this.searchInput) return;
+      const query = this.searchInput.value.trim().toLowerCase();
+      let anyVisible = false;
+      this.availableContainer.querySelectorAll(".action-group").forEach((groupEl) => {
+        const groupName = groupEl.getAttribute("data-search-group") || "";
+        const groupMatches = query !== "" && groupName.includes(query);
+        let groupHasVisible = false;
+        groupEl.querySelectorAll(".action-item-draggable").forEach((itemEl) => {
+          const name = itemEl.getAttribute("data-search-name") || "";
+          const show = !query || groupMatches || name.includes(query);
+          itemEl.style.display = show ? "" : "none";
+          if (show) groupHasVisible = true;
+        });
+        groupEl.style.display = groupHasVisible ? "" : "none";
+        if (groupHasVisible) anyVisible = true;
+      });
+      if (this.searchEmptyEl) {
+        this.searchEmptyEl.style.display = query && !anyVisible ? "" : "none";
+      }
+    }
+    /** 把 draggedId 移动到 targetId 之前（after=false）或之后（after=true） */
+    moveActionRelative(draggedId, targetId, after) {
+      const from = this.selectedActions.indexOf(draggedId);
+      if (from < 0 || draggedId === targetId) return;
+      this.selectedActions.splice(from, 1);
+      const targetIdx = this.selectedActions.indexOf(targetId);
+      if (targetIdx < 0) {
+        this.selectedActions.splice(from, 0, draggedId);
+        return;
+      }
+      this.selectedActions.splice(after ? targetIdx + 1 : targetIdx, 0, draggedId);
+    }
+    /** 上/下移一位（delta = -1 或 1），只在可见的已解析功能之间移动 */
+    moveActionByOffset(id, delta, visibleIds) {
+      const from = visibleIds.indexOf(id);
+      const to = from + delta;
+      if (from < 0 || to < 0 || to >= visibleIds.length) return false;
+      this.moveActionRelative(id, visibleIds[to], delta > 0);
+      return true;
+    }
+    clearDropIndicators() {
+      if (!this.selectedContainer) return;
+      this.selectedContainer.querySelectorAll(".drop-before, .drop-after").forEach((el) => {
+        el.classList.remove("drop-before", "drop-after");
+      });
+    }
     updateSelectedList() {
+      const scrollTop = this.selectedContainer.scrollTop;
       this.selectedContainer.empty();
-      const selectedActions = this.allActions.filter((a) => this.selectedActions.has(a.actionId));
-      if (selectedActions.length === 0) {
+      this.dropTarget = null;
+      const actionById = /* @__PURE__ */ new Map();
+      for (const a of this.allActions) actionById.set(a.actionId, a);
+      const visibleIds = this.selectedActions.filter((id) => actionById.has(id));
+      if (visibleIds.length === 0) {
         this.selectedContainer.createEl("p", {
           text: this.t("clickToAdd"),
           cls: "empty-hint"
         });
         return;
       }
-      for (const action of selectedActions) {
+      visibleIds.forEach((id, index) => {
+        const action = actionById.get(id);
         const itemEl = this.selectedContainer.createDiv("selected-action-item");
-        itemEl.setAttribute("data-action-id", action.actionId);
+        itemEl.setAttribute("data-action-id", id);
+        itemEl.setAttribute("draggable", "true");
+        itemEl.setAttribute("title", this.t("dragToReorder"));
+        const handle = itemEl.createSpan("drag-handle");
+        handle.textContent = "\u2261";
+        handle.setAttribute("aria-hidden", "true");
         const iconSpan = itemEl.createSpan("item-icon");
         setSvgContent(iconSpan, action.icon);
         const nameSpan = itemEl.createSpan("item-name");
         nameSpan.textContent = action.actionName;
+        const controls = itemEl.createSpan("item-controls");
+        const upBtn = controls.createSpan("move-btn move-up");
+        upBtn.textContent = "\u2191";
+        upBtn.setAttribute("aria-label", this.t("moveUp"));
+        upBtn.setAttribute("title", this.t("moveUp"));
+        if (index === 0) upBtn.classList.add("is-disabled");
+        upBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (this.moveActionByOffset(id, -1, visibleIds)) this.updateSelectedList();
+        });
+        const downBtn = controls.createSpan("move-btn move-down");
+        downBtn.textContent = "\u2193";
+        downBtn.setAttribute("aria-label", this.t("moveDown"));
+        downBtn.setAttribute("title", this.t("moveDown"));
+        if (index === visibleIds.length - 1) downBtn.classList.add("is-disabled");
+        downBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (this.moveActionByOffset(id, 1, visibleIds)) this.updateSelectedList();
+        });
         const removeBtn = itemEl.createSpan("remove-btn");
         removeBtn.textContent = "\xD7";
+        removeBtn.setAttribute("title", this.t("removeAction"));
         removeBtn.addEventListener("click", (e) => {
           e.stopPropagation();
-          this.selectedActions.delete(action.actionId);
+          this.selectedActions = this.selectedActions.filter((x) => x !== id);
           this.updateSelectedList();
           this.availableContainer.querySelectorAll(".action-item-draggable").forEach((el) => {
-            if (el.getAttribute("data-action-id") === action.actionId) {
+            if (el.getAttribute("data-action-id") === id) {
               el.classList.remove("in-group");
             }
           });
@@ -1174,12 +1372,60 @@ var SidebarOrganizer = (() => {
             if (!parent) return;
             const items = parent.querySelectorAll(".action-item-draggable");
             const allSelected = Array.from(items).every(
-              (el) => this.selectedActions.has(el.getAttribute("data-action-id") || "")
+              (el) => this.selectedActions.includes(el.getAttribute("data-action-id") || "")
             );
             header.classList.toggle("all-selected", allSelected);
           });
         });
-      }
+        itemEl.addEventListener("dragstart", (e) => {
+          this.draggedActionId = id;
+          itemEl.classList.add("dragging");
+          if (e.dataTransfer) {
+            e.dataTransfer.effectAllowed = "move";
+            try {
+              e.dataTransfer.setData("text/plain", id);
+            } catch (e2) {
+            }
+          }
+        });
+        itemEl.addEventListener("dragend", () => {
+          this.draggedActionId = null;
+          this.dropTarget = null;
+          itemEl.classList.remove("dragging");
+          this.clearDropIndicators();
+        });
+        itemEl.addEventListener("dragover", (e) => {
+          if (!this.draggedActionId) return;
+          e.preventDefault();
+          if (e.dataTransfer) e.dataTransfer.dropEffect = "move";
+          if (this.draggedActionId === id) {
+            this.clearDropIndicators();
+            this.dropTarget = null;
+            return;
+          }
+          const rect = itemEl.getBoundingClientRect();
+          const after = e.clientY > rect.top + rect.height / 2;
+          this.clearDropIndicators();
+          itemEl.classList.add(after ? "drop-after" : "drop-before");
+          this.dropTarget = { id, after };
+        });
+        itemEl.addEventListener("drop", (e) => {
+          const draggedId = this.draggedActionId;
+          const target = this.dropTarget;
+          if (!draggedId) return;
+          e.preventDefault();
+          e.stopPropagation();
+          this.draggedActionId = null;
+          this.dropTarget = null;
+          itemEl.classList.remove("dragging");
+          this.clearDropIndicators();
+          if (target && target.id !== draggedId) {
+            this.moveActionRelative(draggedId, target.id, target.after);
+            this.updateSelectedList();
+          }
+        });
+      });
+      this.selectedContainer.scrollTop = scrollTop;
     }
     renderStep2() {
       const { contentEl } = this;
@@ -1234,7 +1480,7 @@ var SidebarOrganizer = (() => {
             new import_obsidian2.Notice(this.t("pleaseEnterName"));
             return;
           }
-          if (this.selectedActions.size === 0) {
+          if (this.selectedActions.length === 0) {
             new import_obsidian2.Notice(this.t("pleaseSelectOne"));
             return;
           }
@@ -1243,13 +1489,13 @@ var SidebarOrganizer = (() => {
             if (group) {
               group.name = name;
               group.icon = this.groupIcon.trim();
-              group.actionIds = Array.from(this.selectedActions);
+              group.actionIds = this.selectedActions.slice();
             } else {
               const newGroup = {
                 id: `custom-${Date.now()}`,
                 name,
                 icon: this.groupIcon.trim(),
-                actionIds: Array.from(this.selectedActions),
+                actionIds: this.selectedActions.slice(),
                 order: this.plugin.settings.customGroups.length
               };
               this.plugin.settings.customGroups.push(newGroup);
@@ -1259,7 +1505,7 @@ var SidebarOrganizer = (() => {
               id: `custom-${Date.now()}`,
               name,
               icon: this.groupIcon.trim(),
-              actionIds: Array.from(this.selectedActions),
+              actionIds: this.selectedActions.slice(),
               order: this.plugin.settings.customGroups.length
             };
             this.plugin.settings.customGroups.push(newGroup);
@@ -2172,9 +2418,9 @@ var SidebarOrganizer = (() => {
     }
     identifyAction(element) {
       var _a, _b;
-      const ariaLabel = element.getAttribute("aria-label") || "";
+      const ariaLabel = element.getAttribute("aria-label") || element.getAttribute("data-original-label") || "";
       const dataView = element.getAttribute("data-view") || "";
-      const svgIcon = ((_a = element.querySelector("svg")) == null ? void 0 : _a.outerHTML) || "";
+      const svgIcon = element.getAttribute("data-original-svg") || ((_a = element.querySelector("svg")) == null ? void 0 : _a.outerHTML) || "";
       const displayName = ariaLabel;
       if (!displayName) return null;
       const pluginInfo = this.matchPlugin(displayName, dataView);
